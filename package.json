@@ -1,0 +1,26 @@
+{
+  "name": "agentbus",
+  "version": "0.1.0",
+  "description": "Room-based async collaboration bus for CLI agents",
+  "type": "module",
+  "main": "dist/src/agentbus/orchestrator.js",
+  "bin": {
+    "agentbus": "./dist/bin/agentbus.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:cli": "vitest run tests/agentbus/cli.test.ts"
+  },
+  "dependencies": {
+    "uuid": "^10.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.2"
+  }
+}
