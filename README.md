@@ -1,3 +1,8 @@
+> **已退役（2026-12-16）**：本仓是 Hub 演进过程中的历史阶段，能力已被 Hub 6.2 覆盖。当前替代：Hub hub-relay / outbox / Paseo。
+> 当前主干见 [site-factory-hub](https://github.com/CtriXin/site-factory-hub)，本仓仅作历史留存，不再迭代；本地克隆已清理。
+
+---
+
 # AgentBus
 
 Room-based async collaboration bus for CLI agents.
